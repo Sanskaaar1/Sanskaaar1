@@ -70,22 +70,16 @@ I'm interested in understanding and improving the systems that power modern AI �
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="CMake" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## GPU Computing & Profiling
+> ## GPU Computing, HPC & AI Infrastructure
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nvidia/nvidia-original.svg" alt="NVIDIA" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.simpleicons.org/nvidia/76B900" alt="NVIDIA" width="48" height="48" style="margin: 6px;" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Slurm_logo.svg" alt="Slurm" width="48" height="48" style="margin: 6px;" />
+  <img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes" width="48" height="48" style="margin: 6px;" />
+  <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="48" height="48" style="margin: 6px;" />
+  <img src="https://cdn.simpleicons.org/vllm" alt="vLLM" width="48" height="48" style="margin: 6px;" />
+  <img src="https://avatars.githubusercontent.com/u/211385051?s=96&v=4" alt="llm-d" width="48" height="48" style="margin: 6px;" />
 </p>
-
-NVIDIA Nsight Compute (NCU) · NVIDIA Nsight Systems (NSYS) · CUDA · GPU Kernel Profiling · Performance Benchmarking · Kernel Optimization
-
-> ## HPC & Distributed Computing
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
-</p>
-
-Slurm · Kubernetes · Distributed Training · High Performance Computing (HPC) · Containerized Workloads
 
 > ## Software Engineering & Infrastructure
 
@@ -97,35 +91,26 @@ Slurm · Kubernetes · Distributed Training · High Performance Computing (HPC) 
 
 ---
 
-## 📈 GitHub Stats & Trophies
-
-<table align="center" width="100%">
-  <tr>
-    <td width="49%" align="center" valign="top">
-      <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=sanskaaar1">
-        <img
-          src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark"
-          alt="GitHub Profile Signal"
-          width="100%"
-        />
-      </a>
-    </td>
-    <td width="2%"></td>
-    <td width="49%" align="center" valign="top">
-      <img
-        src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400"
-        alt="GitHub Streak Stats"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
+## 📊 GitHub Stats & Trophies
 
 <p align="center">
   <img
-    src="https://www.gitskins.com/api/section/stack?username=sanskaaar1&theme=github-dark&mode=dark"
-    alt="Top Languages"
+    src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark"
+    alt="GitHub Profile Signal"
+    width="47%"
+    align="top"
   />
+  &nbsp;&nbsp;
+  <img
+    src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400"
+    alt="GitHub Streak"
+    width="47%"
+    align="top"
+  />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=sanskaaar1&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
 
 <p align="center">
