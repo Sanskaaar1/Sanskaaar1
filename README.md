@@ -70,22 +70,29 @@ I'm interested in understanding and improving the systems that power modern AI �
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cmake/cmake-original.svg" alt="CMake" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## GPU & Profiling
+> ## GPU Computing & Profiling
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nvidia/nvidia-original.svg" alt="NVIDIA" width="48" height="48" style="margin: 4px;" />
 </p>
 
-NVIDIA Nsight Compute · GPU Kernel Profiling · Performance Benchmarking
+NVIDIA Nsight Compute (NCU) · NVIDIA Nsight Systems (NSYS) · CUDA · GPU Kernel Profiling · Performance Benchmarking · Kernel Optimization
+
+> ## HPC & Distributed Computing
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
+</p>
+
+Slurm · Kubernetes · Distributed Training · High Performance Computing (HPC) · Containerized Workloads
 
 > ## Software Engineering & Infrastructure
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
 </p>
 
 ---
@@ -94,9 +101,9 @@ NVIDIA Nsight Compute · GPU Kernel Profiling · Performance Benchmarking
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanskaaar1">
-    <img src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark" alt="sanskaaar1's GitHub Stats" width="49%" />
+    <img src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sanskaaar1's GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
@@ -104,11 +111,7 @@ NVIDIA Nsight Compute · GPU Kernel Profiling · Performance Benchmarking
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark" alt="Sanskar Prasad's GitHub Trophies" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" alt="sanskaaar1's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" alt="GitHub Contribution Activity" width="95%" />
 </p>
 
 ---
@@ -124,14 +127,10 @@ NVIDIA Nsight Compute · GPU Kernel Profiling · Performance Benchmarking
   </a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" />
-</picture>
+<p align="center">
+  <i>Understanding AI from the inside out.</i>
+</p>
 
-<div align="center">
-  <!---->
-</div>
+---
 
 <p align="center"><sub>Sanskar Prasad · AI/ML Systems · PyTorch · Open Source</sub></p>
