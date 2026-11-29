@@ -77,8 +77,9 @@ I'm interested in understanding and improving the systems that power modern AI â
   <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Slurm_logo.svg" alt="Slurm" width="48" height="48" style="margin: 6px;" />
   <img src="https://cdn.simpleicons.org/kubernetes/326CE5" alt="Kubernetes" width="48" height="48" style="margin: 6px;" />
   <img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" width="48" height="48" style="margin: 6px;" />
-  <img src="https://cdn.simpleicons.org/vllm" alt="vLLM" width="48" height="48" style="margin: 6px;" />
+  <img src="https://raw.githubusercontent.com/vllm-project/media-kit/main/vLLM-Logo.svg" alt="vLLM" width="48" height="48" style="margin: 6px;" />
   <img src="https://avatars.githubusercontent.com/u/211385051?s=96&v=4" alt="llm-d" width="48" height="48" style="margin: 6px;" />
+  <img src="https://cdn.simpleicons.org/ray/028CF0" alt="Ray" width="48" height="48" style="margin: 6px;" />
 </p>
 
 > ## Software Engineering & Infrastructure
