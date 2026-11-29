@@ -97,21 +97,43 @@ Slurm · Kubernetes · Distributed Training · High Performance Computing (HPC) 
 
 ---
 
-## 📊 GitHub Stats & Trophies
+## 📈 GitHub Stats & Trophies
+
+<table align="center" width="100%">
+  <tr>
+    <td width="49%" align="center" valign="top">
+      <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&utm_medium=readme&utm_campaign=header_image&utm_content=sanskaaar1">
+        <img
+          src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark"
+          alt="GitHub Profile Signal"
+          width="100%"
+        />
+      </a>
+    </td>
+    <td width="2%"></td>
+    <td width="49%" align="center" valign="top">
+      <img
+        src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400"
+        alt="GitHub Streak Stats"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=sanskaaar1">
-    <img src="https://www.gitskins.com/api/section/stats?username=sanskaaar1&theme=github-dark&mode=dark" alt="GitHub Stats" width="49%" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=sanskaaar1&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" width="49%" />
+  <img
+    src="https://www.gitskins.com/api/section/stack?username=sanskaaar1&theme=github-dark&mode=dark"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=sanskaaar1&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark" alt="GitHub Contribution Activity" width="95%" />
+  <img
+    src="https://www.gitskins.com/api/section/heatmap?username=sanskaaar1&theme=github-dark&mode=dark"
+    alt="GitHub Contribution Activity"
+    width="95%"
+  />
 </p>
 
 ---
