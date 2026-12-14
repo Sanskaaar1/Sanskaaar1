@@ -130,7 +130,7 @@ I'm interested in understanding and improving the systems that power modern AI â
   <a href="https://github.com/sanskaaar1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE">
+  <a href="https://in.linkedin.com/in/sanskarkumar-prasad">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
